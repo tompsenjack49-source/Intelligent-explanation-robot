@@ -1,0 +1,4 @@
+# Empty arrays: read only. Each nonempty array must contain six percentages.
+string side
+uint8[] current_limits
+uint8[] speed_limits

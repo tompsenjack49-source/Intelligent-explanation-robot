@@ -1,0 +1,4 @@
+# 国华侧机械臂只有两种可用状态
+int8 LOCKED = 0
+int8 READY = 1
+int8 control_mode

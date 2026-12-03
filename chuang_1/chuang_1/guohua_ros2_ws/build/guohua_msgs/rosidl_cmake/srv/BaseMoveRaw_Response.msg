@@ -1,0 +1,4 @@
+
+bool accepted
+bool stop_frames_sent
+string message
